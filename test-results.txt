@@ -1,0 +1,47 @@
+test_absolute_and_traversal_paths (test_cli.VersionAuditTest.test_absolute_and_traversal_paths) ... ok
+test_bad_manifest_version (test_cli.VersionAuditTest.test_bad_manifest_version) ... ok
+test_bad_utf8 (test_cli.VersionAuditTest.test_bad_utf8) ... ok
+test_binary_nul (test_cli.VersionAuditTest.test_binary_nul) ... ok
+test_bom_crlf (test_cli.VersionAuditTest.test_bom_crlf) ... ok
+test_bounded_line_evidence (test_cli.VersionAuditTest.test_bounded_line_evidence) ... ok
+test_byte_limit (test_cli.VersionAuditTest.test_byte_limit) ... ok
+test_duplicate_identical (test_cli.VersionAuditTest.test_duplicate_identical) ... ok
+test_duplicate_malformed (test_cli.VersionAuditTest.test_duplicate_malformed) ... ok
+test_duplicate_selector (test_cli.VersionAuditTest.test_duplicate_selector) ... ok
+test_empty_exception_rationale (test_cli.VersionAuditTest.test_empty_exception_rationale) ... ok
+test_empty_prefix (test_cli.VersionAuditTest.test_empty_prefix) ... ok
+test_empty_version (test_cli.VersionAuditTest.test_empty_version) ... ok
+test_entry_bound (test_cli.VersionAuditTest.test_entry_bound) ... ok
+test_exact_case (test_cli.VersionAuditTest.test_exact_case) ... ok
+test_exception_matches_authoritative_invalid (test_cli.VersionAuditTest.test_exception_matches_authoritative_invalid) ... ok
+test_exception_requires_review (test_cli.VersionAuditTest.test_exception_requires_review) ... ok
+test_external_symlink (test_cli.VersionAuditTest.test_external_symlink) ... ok
+test_failure_overrides_exception (test_cli.VersionAuditTest.test_failure_overrides_exception) ... ok
+test_internal_symlink (test_cli.VersionAuditTest.test_internal_symlink) ... ok
+test_line_count_limit (test_cli.VersionAuditTest.test_line_count_limit) ... ok
+test_line_limit (test_cli.VersionAuditTest.test_line_limit) ... ok
+test_literal_regex_metacharacters (test_cli.VersionAuditTest.test_literal_regex_metacharacters) ... ok
+test_literal_suffix (test_cli.VersionAuditTest.test_literal_suffix) ... ok
+test_lone_cr (test_cli.VersionAuditTest.test_lone_cr) ... ok
+test_malformed_version_whitespace (test_cli.VersionAuditTest.test_malformed_version_whitespace) ... ok
+test_manifest_bound (test_cli.VersionAuditTest.test_manifest_bound) ... ok
+test_mismatch_not_order_inference (test_cli.VersionAuditTest.test_mismatch_not_order_inference) ... ok
+test_missing_file (test_cli.VersionAuditTest.test_missing_file) ... ok
+test_missing_marker (test_cli.VersionAuditTest.test_missing_marker) ... ok
+test_multiple_unique_selectors (test_cli.VersionAuditTest.test_multiple_unique_selectors) ... ok
+test_no_numeric_semver_matching (test_cli.VersionAuditTest.test_no_numeric_semver_matching) ... ok
+test_nonfinite_and_duplicate_manifest (test_cli.VersionAuditTest.test_nonfinite_and_duplicate_manifest) ... ok
+test_nonregular_file (test_cli.VersionAuditTest.test_nonregular_file) ... ok
+test_not_substring (test_cli.VersionAuditTest.test_not_substring) ... ok
+test_pass (test_cli.VersionAuditTest.test_pass) ... ok
+test_symlink_directory (test_cli.VersionAuditTest.test_symlink_directory) ... ok
+test_unicode_version_unsupported (test_cli.VersionAuditTest.test_unicode_version_unsupported) ... ok
+test_unknown_manifest_field (test_cli.VersionAuditTest.test_unknown_manifest_field) ... ok
+test_unsupported_extension (test_cli.VersionAuditTest.test_unsupported_extension) ... ok
+test_version_too_long (test_cli.VersionAuditTest.test_version_too_long) ... ok
+test_wrong_suffix (test_cli.VersionAuditTest.test_wrong_suffix) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 3.986s
+
+OK

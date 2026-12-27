@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "selector_count": 1,
+  "counts": {
+    "MATCH": 1
+  },
+  "selectors": [
+    {
+      "selector_index": 1,
+      "status": "MATCH",
+      "marker_count": 1,
+      "line_numbers": [
+        2
+      ]
+    }
+  ]
+}

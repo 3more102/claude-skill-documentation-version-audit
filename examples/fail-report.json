@@ -1,0 +1,34 @@
+{
+  "status": "FAIL",
+  "selector_count": 3,
+  "counts": {
+    "AMBIGUOUS_MARKER": 1,
+    "MISSING_MARKER": 1,
+    "VERSION_MISMATCH": 1
+  },
+  "selectors": [
+    {
+      "selector_index": 1,
+      "status": "VERSION_MISMATCH",
+      "marker_count": 1,
+      "line_numbers": [
+        2
+      ]
+    },
+    {
+      "selector_index": 2,
+      "status": "AMBIGUOUS_MARKER",
+      "marker_count": 2,
+      "line_numbers": [
+        2,
+        3
+      ]
+    },
+    {
+      "selector_index": 3,
+      "status": "MISSING_MARKER",
+      "marker_count": 0,
+      "line_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "status": "REVIEW",
+  "selector_count": 2,
+  "counts": {
+    "MATCH": 1,
+    "REVIEW_EXCEPTION": 1
+  },
+  "selectors": [
+    {
+      "selector_index": 1,
+      "status": "MATCH",
+      "marker_count": 1,
+      "line_numbers": [
+        2
+      ]
+    },
+    {
+      "selector_index": 2,
+      "status": "REVIEW_EXCEPTION",
+      "marker_count": 1,
+      "line_numbers": [
+        2
+      ]
+    }
+  ]
+}
